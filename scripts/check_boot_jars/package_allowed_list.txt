@@ -330,3 +330,6 @@ org\.voltageos.*
 ###################################################
 # Xiaomi adds
 com\.xiaomi\..*
+
+# OnePlus Framework
+com\.color\.inner\.view\.*
